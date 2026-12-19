@@ -1,0 +1,7 @@
+signal,comparison,mean_change,sd,t,p_value,cohens_dz
+Heart rate (bpm),stress - baseline,10.87,2.45,14.01,2e-07,4.43
+Heart rate (bpm),recovery - baseline,2.63,1.21,6.87,7.3e-05,2.17
+Breathing rate (breaths/min),stress - baseline,4.03,0.8,16.02,6.4e-08,5.07
+Breathing rate (breaths/min),recovery - baseline,0.98,0.31,9.87,4e-06,3.12
+Skin temperature (°C),stress - baseline,-0.59,0.16,-11.85,8.5e-07,-3.75
+Skin temperature (°C),recovery - baseline,-0.18,0.06,-9.83,4.1e-06,-3.11

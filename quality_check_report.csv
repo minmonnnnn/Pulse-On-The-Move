@@ -1,0 +1,4 @@
+signal,n,missing,out_of_range,valid_range
+heart_rate_bpm,450,13,3,40-180
+breathing_rate_bpm,450,13,0,6-30
+skin_temp_c,450,13,0,28-37
